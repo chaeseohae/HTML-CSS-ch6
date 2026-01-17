@@ -1,0 +1,161 @@
+body {
+    margin: 0px;
+    font-family: Circular, spotify-circular, Helvetica, Arial, sans-serif;
+    color: white;
+}
+a { 
+    color: white;
+}
+.nav {
+    height: 80px;
+    background-color: black;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.nav-item {
+    padding: 28px 17px;
+    font-weight: 700;
+    text-decoration: none;
+}
+a:hover {
+    color: #1ed760;;
+}
+
+.main {
+    height: 969px;
+    background-color: rgb(41, 65, 171);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-image: url(https://www-growth.scdn.co/static/home/bursts.svg);
+    background-size: 175%;
+    background-position: 46% 4%;
+}
+.main-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.headline {
+    font-size: 146px;
+    line-height: 166px;
+    color: #1ed760;
+    font-weight: 900;
+    text-align: center;
+    position: relative;
+    top: -0.05em;
+}
+.headline-first {
+    position: relative;
+    left: -0.95em;
+}
+.headline-second {
+    position: relative;
+    left: 1.25em;
+    margin-bottom: 30px;
+}
+.sub-headline {
+    color: #1ed760;
+    font-size: 18px;
+    line-height: 24px;
+    padding-bottom: 40px;
+    text-align: center;
+}
+.button-style {
+    color: rgb(41, 65, 171);
+    border-radius: 500px;
+    padding: 14px 32px;
+    background-color: #1ed760;
+    border: none;
+    font-size: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+.button-style:hover {
+    transform: scale(1.07);
+    background-color: #2de26d;
+}
+
+.footer {
+    height: 530px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+}
+.container {
+    max-width: 1170px;
+    width: 100%;
+    padding-top: 80px;
+    padding-bottom: 50px;
+}
+.title {
+    color: #919496;
+    font-weight: 900;
+    margin: 20px 0px;
+}
+.item {
+    text-decoration: none;
+    color: white;
+    flex-direction: column;
+    padding: 3px 0 15px 0;
+}
+.footer-menu {
+    display: flex;
+    justify-content: space-around;
+    height: 346px;
+}
+.first-box {
+    width: 60%;
+    display: flex;
+    justify-content: space-between;
+    
+}
+.column {
+    display: flex;
+    flex-direction: column;
+    padding: 0 15px;
+}
+.second-box {
+    width: 40%;
+    display: flex;
+    justify-content: flex-end;
+}
+.icon-box {
+    color: white;
+    background-color: #222322;
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 15px;
+    cursor: pointer;
+}
+.icon {
+    font-size: 24px;
+}
+.icon:hover {
+    color: #1ed760;
+}
+.first-line {
+    color: #919496;
+    font-size: 12px;
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 10px;
+    align-items: flex-end;
+}
+.second-line {
+    color: #919496;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+.second-line-item {
+    color: #919496;
+    margin-right: 24px;
+    text-decoration: none;
+}
